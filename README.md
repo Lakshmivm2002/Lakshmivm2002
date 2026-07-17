@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌸 Hi, I'm Your Name
+# 🌸 Hi, I'm Lakshmi
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1000&color=F48FB1&center=true&vCenter=true&width=650&lines=Software+Engineer;Python+Developer;Building+Scalable+Projects;Always+Learning+New+Technologies+🌷" />
 
